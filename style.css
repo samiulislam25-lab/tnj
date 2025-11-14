@@ -1,0 +1,346 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+nav {
+
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+nav ul li a:hover {
+    color: #ffd700; 
+}
+section {
+    padding: 80px 0;
+    text-align: center;
+}
+section:nth-child(even) { 
+    background-color: #e9e9e9;
+}
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+#intro {
+    background-color: #333;
+    color: #fff;
+    padding: 100px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh; 
+}
+#intro img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ffd700; 
+    margin-bottom: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#intro img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.6); 
+}
+
+#intro h2 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+#intro p {
+    font-size: 1.4rem;
+    max-width: 900px;
+    line-height: 1.5;
+    color: #ddd;
+}
+#services .service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+#services .service-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    border: 2px solid transparent;
+    display: flex;
+    flex-direction: column;
+}
+
+#services .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+#services .service-card i {
+    font-size: 3rem;
+    color: #555; 
+    margin-bottom: 20px;
+}
+
+#services .service-card h3 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+#services .service-card .price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffd700; 
+    margin-bottom: 20px;
+}
+
+#services .service-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 25px 0;
+    flex-grow: 1; 
+}
+
+#services .service-card ul li {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 10px; 
+}
+
+#services .service-card ul li .fa-check-circle {
+    color: #28a745; 
+}
+
+#services .service-card ul li .cross-icon {
+    color: #dc3545; 
+}
+
+.btn {
+    display: inline-block;
+    background-color: #333;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn:hover {
+    background-color: #ffd700;
+    color: #333;
+}
+#services .service-card.premium {
+    background-color: #222; 
+    color: #fff;
+    border-color: #ffd700; 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+#services .service-card.premium h3,
+#services .service-card.premium i {
+    color: #ffd700; 
+}
+
+#services .service-card.premium .price {
+    color: #fff; 
+}
+
+#services .service-card.premium .btn {
+    background-color: #ffd700;
+    color: #333;
+}
+
+#services .service-card.premium .btn:hover {
+    background-color: #fff;
+    color: #333;
+}
+#testimonials .testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+#testimonials .testimonial-item {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#testimonials .testimonial-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+#testimonials .testimonial-item .client-rating {
+    color: #ffd700; /* Gold stars */
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+#testimonials .testimonial-item .client-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #ffd700; /* Gold border for client photo */
+}
+
+#testimonials .testimonial-item p {
+    font-style: italic;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+#testimonials .testimonial-item .author {
+    font-weight: bold;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Ratings Section */
+#ratings {
+    background-color: #f4f4f4; /* Set background explicitly if section:nth-child(even) applies to it */
+}
+
+#ratings .rating-stars {
+    font-size: 2.5rem;
+    color: #ffd700; /* Gold stars */
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+#ratings p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Contact Section adjustments for links */
+#contact a {
+    color: #ffd700; /* Gold for contact links */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0;
+    color: #bbb;
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    nav .container {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 15px;
+        justify-content: center;
+    }
+    nav ul li {
+        margin: 0 10px;
+    }
+    #intro h2 {
+        font-size: 2.5rem;
+    }
+    #intro p {
+        font-size: 1.1rem;
+    }
+    section {
+        padding: 60px 0;
+    }
+    .container {
+        width: 90%;
+    }
+    h2 {
+        font-size: 2rem;
+    }
+    p {
+        font-size: 1rem;
+    }
+    #services .service-card ul li {
+        justify-content: flex-start; /* Align list items left on smaller screens */
+    }
+}
+
+
